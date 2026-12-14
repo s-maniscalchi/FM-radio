@@ -21,11 +21,12 @@ To create an electrical schema I used the website https://app.cirkitdesigner.com
 
 ### Stage 1
 
+I had only received the USB cable, the jumper wires and the button so in Stage 1 I wanted to test how my button works and if it even does it. 
+
 * **Control interface:** Wired the KY-040 rotary encoder to the Arduino Uno and verified step-by-step frequency tuning (`87.5–108.0 MHz`) and button input via the Serial Monitor.
 * **Control logic:** Designed the single-knob interface—rotate to fine-tune frequency, short press to cycle through preset channels, and press and hold to turn the radio off/on.
-* **Enclosure planning:** Defined the structural dimensions for the custom craft-stick housing and speaker mounting.
 
-## Pinout (Current Setup)
+#### Pinout (Current Setup)
 
 | KY-040 Pin | Arduino Uno Pin |
 | :--- | :--- |
@@ -34,4 +35,41 @@ To create an electrical schema I used the website https://app.cirkitdesigner.com
 | `CLK` | `D2` |
 | `DT` | `D3` |
 | `SW` | `D4` |
+
+#### Testing
+Test sketch is in [`code/ky040_test/ky040_test_1/ky040_test_1.ino`](code/ky040_test/ky040_test_1/ky040_test_1.ino) and was generated with AI assistance. NOTE: All the code is writted in Swedish.
+By going into *serial monitor* I could test by rotating the button and pressing the button if I received what I had expected. I got this:
+
+```code
+Frekvens: 99.4 MHz
+=== KY-040 Test startad ===
+Vrid ratten for att andra frekvens, tryck in knappen for att testa SW.
+Frekvens: 99.4 MHz
+Medurs (+0.1 MHz) -> Frekvens: 99.5 MHz
+Medurs (+0.1 MHz) -> Frekvens: 99.6 MHz
+Medurs (+0.1 MHz) -> Frekvens: 99.7 MHz
+Medurs (+0.1 MHz) -> Frekvens: 99.8 MHz
+Medurs (+0.1 MHz) -> Frekvens: 99.9 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.8 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.7 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.6 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Knapp tryckt (SW)! Aktuell frekvens: 99.5 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.4 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.3 MHz
+Moturs (-0.1 MHz) -> Frekvens: 99.2 MHz
+```
+Which is exactly what I wanted.
+
+
+
+
+
+
+
 
