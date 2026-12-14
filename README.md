@@ -17,7 +17,7 @@ I don't really know how powering will work. My idea right now is that I will use
 
 ## Other:
 I will also create my own radio case with popsicles and glue. Right now the front lookes like this:
-![Front side of popsicle radio case](images/case/front_1.0.jpg)
+<img src="images/case/front_1.0.jpg" alt="Front side of posicle radio case" width="200">
 
 ## Current Progress
 
