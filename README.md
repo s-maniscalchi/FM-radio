@@ -65,7 +65,9 @@ Moturs (-0.1 MHz) -> Frekvens: 99.3 MHz
 Moturs (-0.1 MHz) -> Frekvens: 99.2 MHz
 ```
 Which is exactly what I wanted.
-
+---
+#### My circuit in stage 1
+![My electrical circuit in stage 1](images/circuit_stage_1.jpg)
 
 
 
