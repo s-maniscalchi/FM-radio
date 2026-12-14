@@ -16,7 +16,7 @@ The idea came to me when I thought of a christmas present to my girlfriend. We l
 
 ### Stage 0
 To create an electrical schema I used the website https://app.cirkitdesigner.com because It had most of my components I the one It didn't have I could create and set the pins. The schema I came upp with looked like this:
-![The electrical schema](images/schema.jpg)
+![The electrical schema](images/schema.png)
 
 
 ### Stage 1
