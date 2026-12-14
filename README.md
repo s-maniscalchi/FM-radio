@@ -12,11 +12,18 @@ The idea came to me when I thought of a christmas present to my girlfriend. We l
 * **Speaker:** Visaton FR 10HM (100 mm, 20W) *(arriving soon)*
 * **Enclosure & Wiring:** Handcrafted wooden craft-stick enclosure, breadboard, jumper wires, and 4.8 mm flat-spade speaker connectors
 
+## Problems:
+I don't really know how powering will work. My idea right now is that I will use a powerbank but I have ideas of using batteries and an on/off switch.
+
+## Other:
+I will also create my own radio case with popsicles and glue. Right now the front lookes like this:
+![Front side of popsicle radio case](images/case/front_1.0.jpg)
+
 ## Current Progress
 
 ### Stage 0
-To create an electrical schema I used the website https://app.cirkitdesigner.com because It had most of my components I the one It didn't have I could create and set the pins. The schema I came upp with looked like this:
-![The electrical schema](images/schema.png)
+To create an electrical schema I used the website https://app.cirkitdesigner.com because It had most of my components. The one It didn't have I could create and set the pins right. The schema I came upp with looked like this:
+![The electrical schema](images/circuit/schema.png)
 
 
 ### Stage 1
@@ -67,7 +74,7 @@ Moturs (-0.1 MHz) -> Frekvens: 99.2 MHz
 Which is exactly what I wanted.
 ---
 #### My circuit in stage 1
-![My electrical circuit in stage 1](images/circuit_stage_1.jpg)
+![My electrical circuit in stage 1](images/circuit/circuit_stage_1.jpg)
 
 
 
