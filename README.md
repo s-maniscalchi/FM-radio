@@ -76,6 +76,9 @@ Which is exactly what I wanted.
 #### My circuit in stage 1
 ![My electrical circuit in stage 1](images/circuit/circuit_stage_1.jpg)
 
+#### Did some painting on the wood here are the front and one side:
+<img src="images/case/front_1.0_painted.jpg" alt="Front side of posicle radio case painted" width="200">
+<img src="images/case/side.jpg" alt="Front side of posicle radio case painted" width="200">
 
 
 
