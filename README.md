@@ -104,5 +104,5 @@ I had now received the TEA5767 FM module and the TDA2822M amplifier, so in this 
 | TEA5767 `SCL` | `A5` | I2C Clock |
 
 #### Testing
-Using the Serial Monitor (`9600` baud) and the Marshall speaker via AUX, I verified both signal strength (`0–15`), stereo lock, and real-time frequency tuning. A video of the Stage 2 test (tuning frequencies with the KY-040 and hearing the audio through the Marshall speaker) is available here: [Stage 2 Test Video](videos/stage2_test.mp4).
+Using the Serial Monitor (`9600` baud) and the Marshall speaker via AUX, I verified both signal strength (`0–15`), stereo lock, and real-time frequency tuning. A video of the Stage 2 test (tuning frequencies with the KY-040 and hearing the audio through the Marshall speaker) is available here: The audio came through clearly, confirming that the TEA5767 receiver, antenna, and KY-040 frequency/preset controls work together as intended: https://github.com/user-attachments/assets/4693b84e-fbca-46f2-8e45-765c9c77da4f 
 
