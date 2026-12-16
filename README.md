@@ -1,4 +1,4 @@
-# FM-radio (p1,p2,p3,p4)
+# FM-radio (p1,p2,p3,p4) - Swedish Radio
 
 This is a project were I am building my own FM-radio using electrical components and the core is an Arduino Uno.
 
@@ -107,4 +107,10 @@ I had now received the TEA5767 FM module and the TDA2822M amplifier, so in this 
 Using the Serial Monitor (`9600` baud) and the Marshall speaker via AUX, I verified both signal strength (`0–15`), stereo lock, and real-time frequency tuning. 
 
 A video of the Stage 2 test (tuning frequencies with the KY-040 and hearing the audio through the Marshall speaker) is available here: https://github.com/user-attachments/assets/4693b84e-fbca-46f2-8e45-765c9c77da4f 
+
+### The case 1.0 is done and hope I don't need to make a 2.0 version...
+<img src="images/case/case.jpg" alt="posicle radio case painted" width="200">
+<img src="images/case/case1.jpg" alt="posicle radio case painted" width="200">
+<img src="images/case/case2.jpg" alt="posicle radio case painted" width="200">
+
 
