@@ -109,8 +109,8 @@ Using the Serial Monitor (`9600` baud) and the Marshall speaker via AUX, I verif
 A video of the Stage 2 test (tuning frequencies with the KY-040 and hearing the audio through the Marshall speaker) is available here: https://github.com/user-attachments/assets/4693b84e-fbca-46f2-8e45-765c9c77da4f 
 
 ### The case 1.0 is done and hope I don't need to make a 2.0 version...
-<img src="images/case/case.jpg" alt="posicle radio case painted" width="200">
-<img src="images/case/case1.jpg" alt="posicle radio case painted" width="200">
-<img src="images/case/case2.jpg" alt="posicle radio case painted" width="200">
+<img src="images/case/case.JPG" alt="posicle radio case painted" width="200">
+<img src="images/case/case1.JPG" alt="posicle radio case painted" width="200">
+<img src="images/case/case2.JPG" alt="posicle radio case painted" width="200">
 
 
